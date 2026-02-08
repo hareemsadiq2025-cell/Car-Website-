@@ -1,0 +1,93 @@
+body{
+/* background-color: rgb(34, 34, 34); */
+background-color: black;
+
+}
+
+
+
+.first{
+  position:relative;
+  bottom: 70px;
+}
+.second{
+  position: relative;
+  bottom:90px;
+}
+a:hover{
+  color: rgb(59, 59, 112);
+  text-shadow: 10px 10px 10px rgba(226, 49, 36, 0.35);
+}
+
+.badge{
+  position: relative;
+  bottom: 300px;
+
+}
+.fourth{
+  position: relative;
+  bottom: 500px;
+}
+.card:hover{
+  border: rgba(247, 40, 25, 0.35) solid; 
+  cursor: pointer;
+}
+.started{
+  background-color:rgba(216, 26, 13, 0.35)  ;
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  padding: 10px 20px;
+  box-shadow: 2px 2px 20px rgba(247, 40, 25, 0.35) ;
+}
+.started:hover{
+  background-color: transparent;
+  color: rgba(247, 40, 25, 0.35) ;
+  border: 2px rgba(247, 40, 25, 0.35) solid;
+  cursor: pointer;
+}
+.Explore{
+  background-color: rgb(34,38 ,53 ) ;
+  border:1px gray solid;
+  color: white;
+    padding: 10px 20px;
+
+  border-radius: 25px;
+}
+.Explore:hover{
+  background-color: white;
+  color: black;
+  cursor: pointer;
+}
+.main{
+  border-radius: 25px;
+  background-color: blue;
+  color: white;
+  font-weight: bold;
+}
+.main:hover{
+    border-radius: 25px;
+  background-color:blueviolet;
+  color: white;
+  font-weight: bold;
+}
+/* .dabba{
+  position: relative;
+  top: -450px;
+}
+/* .main5{
+  position: relative;
+  bottom: 600px;
+  
+} */
+ .main5:hover{
+ border: 2px solid red;
+ }
+ .main5{
+   background-color: transparent;
+
+ }
+ .new{
+position: relative;
+ bottom: 600px;
+ }
